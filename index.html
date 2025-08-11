@@ -4,13 +4,44 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
-  <title>replit</title>
-  <link href="style.css" rel="stylesheet" type="text/css" />
+  <title>Isobel VR scene</title>
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+  <script src="https://unpkg.com/aframe-environment-component/dist/aframe-environment-component.min.js"></script>
 </head>
 
 <body>
-  Hello world
-  <script src="script.js"></script>
-</body>
+      <a-scene>
+        <a-entity environment="preset:forest; dressingAmount:500;dressingScale:1;skyColor: pink;"></a-entity>
+        <!-- Museum floor starts here -->
+        <a-cylinder id="floor" position="0 0 0" radius="7.5" color="#F2F0EF" height="0.1"></a-cylinder>
+        <!-- Museum wall-->
+        <a-box id="box1" position="0 1.473 -4.907" rotation="0 0 0" scale="10 3 0.2" color="#F2F0EF"></a-box>
+        <a-box id="box2" position="0 1.473 4.907" rotation="0 0 0" scale="10 3 0.2" color="#F2F0EF"></a-box>
+        <a-box id="box3" position="-5.049 1.454 -0.008" rotation="0 -90 0" rotation="0 0 0" scale="10 3 0.2"color="#F2F0EF"></a-box>
+         <a-box id="box4" position="5.049 1.454 -0.008" rotation="0 -90 0" rotation="0 0 0" scale="10 3 0.2"color="#F2F0EF"></a-box>
+        <!-- Museum roof-->
+        <a-cylinder id="roof1Front" segments-radial="3" position="0 3.874 4.907" rotation="-90 0 0"
+          scale="5.774 0.2 1.8" color="pink"></a-cylinder>
+        <a-cylinder id="roof2back" segments-radial="3" position="0 3.874 -4.907" rotation="-90 0 0"
+          scale="5.774 0.2 1.8" color="pink"></a-cylinder>
+        <a-box id="roof_right" position="2.580 4.328 0" rotation="28.433 90 0" scale="10.931 0.20 6.110"
+          color="pink"></a-box>
+        <a-box id="roof_left" position="-2.599 4.321 -0.017" rotation="28.433 -90 0" scale="10.931 0.20 6.130"
+          color="pink"></a-box>
 
-</html>
+        <a-plane id="art1" src="images/kitten.jpg" scale="2 2 0.05" rotation=" 0 90.000 0"
+          position="-4.877 1.712 -0.021"></a-plane>
+        <a-plane id="art2" src="images/cutekitten.jpg" scale="2 2 0.05" rotation=" 0 0 0"
+          position="2.814 1.764 -4.792"></a-plane>
+        <a-plane id="art3" src="images/piglet.jpg" scale="2 2 0.05" rotation="0 0 0"
+          position="-0.162 1.934 -4.792"></a-plane>
+        <a-plane id="art4" src="images/seal.jpg" scale="2 2 0.05" rotation="0 -90 0"
+          position="4.924 1.828 1.066"></a-plane>
+        <!-- end of art-->
+        <!-- 3d object-->
+        <a-obj-model id="3dModel1" src="images/tinker.obj" mtl="images/obj.mtl" position="0 0 0" rotation="-90 0 0" scale=".05 .05 .05"></a-obj-model>
+</a-scene>
+
+    </body>
+
+    </html>
